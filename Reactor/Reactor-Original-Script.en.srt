@@ -1,0 +1,98 @@
+1
+00:00:00,020 --> 00:00:01,145
+A nuclear power plant
+
+2
+00:00:01,145 --> 00:00:03,395
+is the most advanced
+machine on Earth—
+
+3
+00:00:03,395 --> 00:00:05,920
+and all it really does
+is boil water.
+
+4
+00:00:06,010 --> 00:00:07,491
+Inside the core,
+uranium pellets
+
+5
+00:00:07,491 --> 00:00:08,990
+get hit by a tiny neutron.
+
+6
+00:00:09,080 --> 00:00:10,307
+The atom splits,
+
+7
+00:00:10,307 --> 00:00:11,699
+releasing massive heat
+
+8
+00:00:11,699 --> 00:00:13,492
+and three more neutrons—
+
+9
+00:00:13,492 --> 00:00:15,780
+triggering a chain reaction.
+
+10
+00:00:16,040 --> 00:00:17,828
+To stop it from melting down,
+
+11
+00:00:17,828 --> 00:00:20,720
+boron control rods
+drop between the fuel.
+
+12
+00:00:20,910 --> 00:00:22,490
+They absorb extra neutrons
+
+13
+00:00:22,490 --> 00:00:23,580
+like a sponge,
+
+14
+00:00:23,580 --> 00:00:25,760
+instantly cooling the reaction.
+
+15
+00:00:26,080 --> 00:00:28,552
+That heat turns
+pressurized water
+
+16
+00:00:28,552 --> 00:00:30,890
+into superheated steam,
+
+17
+00:00:31,170 --> 00:00:34,058
+which blasts through
+a giant turbine—
+
+18
+00:00:34,058 --> 00:00:35,148
+spinning a magnet
+
+19
+00:00:35,148 --> 00:00:37,580
+to generate electricity.
+
+20
+00:00:38,050 --> 00:00:39,782
+No smoke, no carbon—
+
+21
+00:00:39,782 --> 00:00:40,769
+just pure physics
+
+22
+00:00:40,769 --> 00:00:42,790
+turning atoms into power.
+
+23
+00:00:43,790 --> 00:00:44,960
+And that's why...
+

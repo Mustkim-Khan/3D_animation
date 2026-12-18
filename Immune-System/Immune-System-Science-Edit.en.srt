@@ -1,0 +1,114 @@
+1
+00:00:00,095 --> 00:00:02,060
+Right now, a virus
+could be trying
+
+2
+00:00:02,060 --> 00:00:04,277
+to hijack one of your cells.
+
+3
+00:00:04,772 --> 00:00:07,390
+Here's how your
+immune system fights back.
+
+4
+00:00:08,180 --> 00:00:11,132
+One of the first responders
+is a macrophage.
+
+5
+00:00:11,290 --> 00:00:13,612
+This giant hunter
+wraps its membrane
+
+6
+00:00:13,612 --> 00:00:15,420
+around loose viruses
+
+7
+00:00:15,560 --> 00:00:16,458
+and breaks them down
+
+8
+00:00:16,458 --> 00:00:18,504
+with acid and enzymes.
+
+9
+00:00:19,140 --> 00:00:21,372
+Next, it displays a tiny piece
+
+10
+00:00:21,372 --> 00:00:24,509
+of viral protein
+on its surface.
+
+11
+00:00:24,731 --> 00:00:26,366
+Like a wanted poster,
+
+12
+00:00:26,677 --> 00:00:29,513
+it alerts a matching
+helper T-cell.
+
+13
+00:00:30,150 --> 00:00:31,847
+With help from T-cells,
+
+14
+00:00:31,847 --> 00:00:35,120
+B-cells can make
+Y-shaped antibodies.
+
+15
+00:00:35,470 --> 00:00:37,003
+They swarm the viruses,
+
+16
+00:00:37,003 --> 00:00:38,618
+blocking their spikes
+
+17
+00:00:38,953 --> 00:00:41,440
+so they can't infect
+another cell.
+
+18
+00:00:42,130 --> 00:00:44,854
+Meanwhile,
+killer T-cells recognize
+
+19
+00:00:44,854 --> 00:00:47,451
+cells that are
+already infected.
+
+20
+00:00:47,666 --> 00:00:49,544
+They release proteins
+that tell
+
+21
+00:00:49,544 --> 00:00:52,550
+the infected cell
+to self-destruct.
+
+22
+00:00:53,054 --> 00:00:55,598
+Some memory cells
+can stay for years.
+
+23
+00:00:55,722 --> 00:00:57,212
+If the virus returns,
+
+24
+00:00:57,212 --> 00:00:59,101
+they can help you
+fight it faster.
+
+25
+00:00:59,280 --> 00:00:59,932
+Because...
+

@@ -1,5 +1,7 @@
 # Why Mosquitoes Pick You
 
+[Watch the 78-second full version](./Full/) with the blood-type comparison, sweat and pregnancy scenes, and a closing quiz.
+
 [Download the Short](https://github.com/Mustkim-Khan/3D_animation/raw/refs/heads/main/Mosquito/Why-Mosquitoes-Pick-You.mp4) · [English subtitles](./Why-Mosquitoes-Pick-You.en.srt)
 
 Two friends share a park bench. One leaves with six itchy bumps. The other has none. Did the mosquitoes really skip him?
